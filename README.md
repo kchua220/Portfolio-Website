@@ -1,1 +1,1 @@
-https://kchua220.github.io/Portfolio-Website/
+https://kchua220.github.io/portfolio-website/
